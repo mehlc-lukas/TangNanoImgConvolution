@@ -1,0 +1,17 @@
+-d C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\impl\gwsynthesis\Conv_Ver2.vg
+-p GW2AR-18C-QFN88-8
+-pn GW2AR-LV18QN88C8/I7
+-cst C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\Conv_Ver2.cst
+-cfg C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\impl\pnr\device.cfg
+-sdc C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\Conv_Ver2.sdc
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-place_option 0
+-route_option 0
+-clock_route_order 0
+-correct_hold 1
+-route_maxfan 23
+-global_freq 100.000

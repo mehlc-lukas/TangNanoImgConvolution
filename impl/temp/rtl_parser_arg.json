@@ -1,0 +1,48 @@
+{
+    "Device": "GW2AR-18C",
+    "Files": [
+        {
+            "Path": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/ConvMgr.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/ConvProc.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/Conv_lib.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVIRom.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_Top.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_timings.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_tmds.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_tx.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/SD_Mgr.sv",
+            "Type": "verilog"
+        }
+    ],
+    "IncludePath": [
+    ],
+    "LoopLimit": 2000,
+    "ResultFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/impl/temp/rtl_parser.result",
+    "Top": "",
+    "VerilogStd": "sysv",
+    "VhdlStd": "vhdl_93"
+}

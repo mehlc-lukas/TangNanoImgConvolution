@@ -1,0 +1,49 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\Conv_lib.sv'
+Analyzing Verilog file 'C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\ConvMgr.sv'
+Analyzing Verilog file 'C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\ConvProc.sv'
+Analyzing Verilog file 'C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVIRom.sv'
+Analyzing Verilog file 'C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVI_Top.sv'
+Analyzing Verilog file 'C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVI_timings.sv'
+Analyzing Verilog file 'C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVI_tmds.sv'
+Analyzing Verilog file 'C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVI_tx.sv'
+Analyzing Verilog file 'C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\SD_Mgr.sv'
+Compiling module 'DVI_Top'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVI_Top.sv":3)
+Compiling module 'SD_Mgr'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\SD_Mgr.sv":2)
+Extracting RAM for identifier 'buf_a'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\SD_Mgr.sv":32)
+Extracting RAM for identifier 'buf_b'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\SD_Mgr.sv":33)
+Extracting RAM for identifier 'buf_c'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\SD_Mgr.sv":34)
+Compiling module 'ConvMgr_exp'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\ConvMgr.sv":6)
+Extracting RAM for identifier 'line_buf_a'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\ConvMgr.sv":26)
+Extracting RAM for identifier 'line_buf_b'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\ConvMgr.sv":27)
+Extracting RAM for identifier 'line_buf_c'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\ConvMgr.sv":28)
+Extracting RAM for identifier 'seam_bc'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\ConvMgr.sv":31)
+Compiling module 'ConvProc_pipelined'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\ConvProc.sv":55)
+Compiling module 'DVIRom_exp'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVIRom.sv":73)
+Extracting RAM for identifier 'rom_a'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVIRom.sv":93)
+Extracting RAM for identifier 'rom_b'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVIRom.sv":94)
+Extracting RAM for identifier 'rom_c'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVIRom.sv":95)
+Compiling module 'DVI_timings'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVI_timings.sv":1)
+Compiling module 'DVI_TX'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVI_tx.sv":1)
+Compiling module 'DVI_Tmds'("C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVI_tmds.sv":1)
+NOTE  (EX0101) : Current top module is "DVI_Top"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\impl\gwsynthesis\Conv_Ver2.vg" completed
+[100%] Generate report file "C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\impl\gwsynthesis\Conv_Ver2_syn.rpt.html" completed
+GowinSynthesis finish

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="DVI_Top" Lut="4" T_Register="1004(0)" T_Alu="742(0)" T_Lut="2211(4)" T_Bsram="46(0)" T_Ssram="384(0)">
+ <SubModule name="u_sd" Register="153" Alu="12" Lut="1346" Ssram="384" T_Register="153(153)" T_Alu="12(12)" T_Lut="1346(1346)" T_Ssram="384(384)"/>
+ <SubModule name="u_lbuf" Register="453" Alu="7" Lut="342" Bsram="4" T_Register="453(453)" T_Alu="7(7)" T_Lut="342(342)" T_Bsram="4(4)"/>
+ <SubModule name="u_proc_a" Register="136" Alu="197" Lut="72" T_Register="136(136)" T_Alu="197(197)" T_Lut="72(72)"/>
+ <SubModule name="u_proc_b" Register="98" Alu="197" Lut="72" T_Register="98(98)" T_Alu="197(197)" T_Lut="72(72)"/>
+ <SubModule name="u_proc_c" Register="98" Alu="197" Lut="72" T_Register="98(98)" T_Alu="197(197)" T_Lut="72(72)"/>
+ <SubModule name="u_rom" Register="11" Alu="72" Lut="119" Bsram="42" T_Register="11(11)" T_Alu="72(72)" T_Lut="119(119)" T_Bsram="42(42)"/>
+ <SubModule name="u_timing" Register="23" Lut="54" T_Register="23(23)" T_Lut="54(54)"/>
+ <SubModule name="u_dvi" Lut="1" T_Register="32(0)" T_Alu="60(0)" T_Lut="130(1)">
+  <SubModule name="u_enc_b" Register="11" Alu="20" Lut="62" T_Register="11(11)" T_Alu="20(20)" T_Lut="62(62)"/>
+  <SubModule name="u_enc_g" Register="11" Alu="20" Lut="33" T_Register="11(11)" T_Alu="20(20)" T_Lut="33(33)"/>
+  <SubModule name="u_enc_r" Register="10" Alu="20" Lut="34" T_Register="10(10)" T_Alu="20(20)" T_Lut="34(34)"/>
+ </SubModule>
+</Module>

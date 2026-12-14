@@ -1,0 +1,55 @@
+IO_LOC  "In_clk27"      4;
+IO_PORT "In_clk27"      IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+
+// ============================================================================
+// Onboard Buttons (Active-High on Tang Nano 20K)
+// ============================================================================
+IO_LOC  "In_rst"        88; // Button S1: System Reset
+IO_PORT "In_rst"        IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+
+IO_LOC  "In_test_pat"   87; // Button S2: Hold for HDMI Checkerboard Test
+IO_PORT "In_test_pat"   IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+
+// ============================================================================
+// Onboard Debug LEDs (Active-Low)
+// ============================================================================
+IO_LOC  "led_status[0]" 15; // LED0: SD Card Init Done
+IO_PORT "led_status[0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+IO_LOC  "led_status[1]" 16; // LED1: Full Frame Read Done
+IO_PORT "led_status[1]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+IO_LOC  "led_status[2]" 17; // LED2: SD Card Error
+IO_PORT "led_status[2]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+// ============================================================================
+// Onboard MicroSD / TF Card Slot (SPI Mode)
+// ============================================================================
+IO_LOC  "SCLK"          83;
+IO_PORT "SCLK"          IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+IO_LOC  "MOSI"          82;
+IO_PORT "MOSI"          IO_TYPE=LVCMOS33 PULL_MODE=UP   DRIVE=8;
+
+IO_LOC  "MISO"          84;
+IO_PORT "MISO"          IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC  "CS_N"          81;
+IO_PORT "CS_N"          IO_TYPE=LVCMOS33 PULL_MODE=UP   DRIVE=8;
+
+// ============================================================================
+// HDMI / DVI TMDS Differential Outputs (Bank 2 = 3.3V)
+// Note: Only constrain *_p pins; Gowin ELVDS_OBUF auto-assigns *_n pairs
+//       (34, 36, 38, 40).
+// ============================================================================
+IO_LOC  "tmds_clk_p"    33;
+IO_PORT "tmds_clk_p"    IO_TYPE=LVCMOS33D PULL_MODE=NONE DRIVE=8;
+
+IO_LOC  "tmds_d_p[0]"   35;
+IO_PORT "tmds_d_p[0]"   IO_TYPE=LVCMOS33D PULL_MODE=NONE DRIVE=8;
+
+IO_LOC  "tmds_d_p[1]"   37;
+IO_PORT "tmds_d_p[1]"   IO_TYPE=LVCMOS33D PULL_MODE=NONE DRIVE=8;
+
+IO_LOC  "tmds_d_p[2]"   39;
+IO_PORT "tmds_d_p[2]"   IO_TYPE=LVCMOS33D PULL_MODE=NONE DRIVE=8;

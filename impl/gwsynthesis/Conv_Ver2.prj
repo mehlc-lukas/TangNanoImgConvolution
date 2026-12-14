@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW2AR-18C" package="QFN88" speed="8" partNumber="GW2AR-LV18QN88C8/I7"/>
+    <FileList>
+        <File path="C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\ConvMgr.sv" type="verilog"/>
+        <File path="C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\ConvProc.sv" type="verilog"/>
+        <File path="C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\Conv_lib.sv" type="verilog"/>
+        <File path="C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVIRom.sv" type="verilog"/>
+        <File path="C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVI_Top.sv" type="verilog"/>
+        <File path="C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVI_timings.sv" type="verilog"/>
+        <File path="C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVI_tmds.sv" type="verilog"/>
+        <File path="C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\DVI_tx.sv" type="verilog"/>
+        <File path="C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\src\SD_Mgr.sv" type="verilog"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="0"/>
+        <Option type="dsp_style" value="auto"/>
+        <Option type="global_freq" value="100.000"/>
+        <Option type="looplimit" value="2000"/>
+        <Option type="map_option" value="1"/>
+        <Option type="max_fanout" value="1000"/>
+        <Option type="netlist_hierarchy" value="1"/>
+        <Option type="opt_goal" value="auto"/>
+        <Option type="output_file" value="C:\Users\lukeb\Desktop\CINVESTAV\Digital\Conv_Ver2\impl\gwsynthesis\Conv_Ver2.vg"/>
+        <Option type="print_all_synthesis_warning" value="0"/>
+        <Option type="ram_rw_check" value="0"/>
+        <Option type="ram_style" value="auto"/>
+        <Option type="rom_style" value="auto"/>
+        <Option type="shift_reg" value="auto"/>
+        <Option type="vcc" value="1.0"/>
+        <Option type="verilog_language" value="sysv-2017"/>
+        <Option type="vhdl_language" value="vhdl-1993"/>
+    </OptionList>
+</Project>

@@ -1,0 +1,20 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW2AR-18C" pn="GW2AR-LV18QN88C8/I7">gw2ar18c-000</Device>
+    <FileList>
+        <File path="src/ConvMgr.sv" type="file.verilog" enable="1"/>
+        <File path="src/ConvProc.sv" type="file.verilog" enable="1"/>
+        <File path="src/Conv_lib.sv" type="file.verilog" enable="1"/>
+        <File path="src/DVIRom.sv" type="file.verilog" enable="1"/>
+        <File path="src/DVI_Top.sv" type="file.verilog" enable="1"/>
+        <File path="src/DVI_timings.sv" type="file.verilog" enable="1"/>
+        <File path="src/DVI_tmds.sv" type="file.verilog" enable="1"/>
+        <File path="src/DVI_tx.sv" type="file.verilog" enable="1"/>
+        <File path="src/SD_Mgr.sv" type="file.verilog" enable="1"/>
+        <File path="src/Conv_Ver2.cst" type="file.cst" enable="1"/>
+        <File path="src/Conv_Ver2.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>

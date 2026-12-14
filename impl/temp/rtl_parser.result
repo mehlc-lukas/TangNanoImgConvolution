@@ -1,0 +1,126 @@
+[
+    {
+        "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/ConvProc.sv",
+        "InstLine": 2,
+        "InstName": "ConvProc",
+        "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/ConvProc.sv",
+        "ModuleLine": 2,
+        "ModuleName": "ConvProc"
+    },
+    {
+        "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/ConvProc.sv",
+        "InstLine": 33,
+        "InstName": "ConvProc_exp",
+        "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/ConvProc.sv",
+        "ModuleLine": 33,
+        "ModuleName": "ConvProc_exp"
+    },
+    {
+        "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVIRom.sv",
+        "InstLine": 1,
+        "InstName": "DVIRom",
+        "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVIRom.sv",
+        "ModuleLine": 1,
+        "ModuleName": "DVIRom"
+    },
+    {
+        "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_Top.sv",
+        "InstLine": 3,
+        "InstName": "DVI_Top",
+        "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_Top.sv",
+        "ModuleLine": 3,
+        "ModuleName": "DVI_Top",
+        "SubInsts": [
+            {
+                "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_Top.sv",
+                "InstLine": 38,
+                "InstName": "u_sd",
+                "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/SD_Mgr.sv",
+                "ModuleLine": 2,
+                "ModuleName": "SD_Mgr"
+            },
+            {
+                "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_Top.sv",
+                "InstLine": 60,
+                "InstName": "u_lbuf",
+                "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/ConvMgr.sv",
+                "ModuleLine": 6,
+                "ModuleName": "ConvMgr_exp"
+            },
+            {
+                "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_Top.sv",
+                "InstLine": 76,
+                "InstName": "u_proc_a",
+                "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/ConvProc.sv",
+                "ModuleLine": 55,
+                "ModuleName": "ConvProc_pipelined"
+            },
+            {
+                "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_Top.sv",
+                "InstLine": 90,
+                "InstName": "u_proc_b",
+                "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/ConvProc.sv",
+                "ModuleLine": 55,
+                "ModuleName": "ConvProc_pipelined"
+            },
+            {
+                "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_Top.sv",
+                "InstLine": 104,
+                "InstName": "u_proc_c",
+                "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/ConvProc.sv",
+                "ModuleLine": 55,
+                "ModuleName": "ConvProc_pipelined"
+            },
+            {
+                "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_Top.sv",
+                "InstLine": 123,
+                "InstName": "u_rom",
+                "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVIRom.sv",
+                "ModuleLine": 73,
+                "ModuleName": "DVIRom_exp"
+            },
+            {
+                "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_Top.sv",
+                "InstLine": 138,
+                "InstName": "u_timing",
+                "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_timings.sv",
+                "ModuleLine": 1,
+                "ModuleName": "DVI_timings"
+            },
+            {
+                "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_Top.sv",
+                "InstLine": 148,
+                "InstName": "u_dvi",
+                "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_tx.sv",
+                "ModuleLine": 1,
+                "ModuleName": "DVI_TX",
+                "SubInsts": [
+                    {
+                        "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_tx.sv",
+                        "InstLine": 88,
+                        "InstName": "u_enc_b",
+                        "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_tmds.sv",
+                        "ModuleLine": 1,
+                        "ModuleName": "DVI_Tmds"
+                    },
+                    {
+                        "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_tx.sv",
+                        "InstLine": 97,
+                        "InstName": "u_enc_g",
+                        "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_tmds.sv",
+                        "ModuleLine": 1,
+                        "ModuleName": "DVI_Tmds"
+                    },
+                    {
+                        "InstFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_tx.sv",
+                        "InstLine": 106,
+                        "InstName": "u_enc_r",
+                        "ModuleFile": "C:/Users/lukeb/Desktop/CINVESTAV/Digital/Conv_Ver2/src/DVI_tmds.sv",
+                        "ModuleLine": 1,
+                        "ModuleName": "DVI_Tmds"
+                    }
+                ]
+            }
+        ]
+    }
+]
